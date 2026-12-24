@@ -11,3 +11,24 @@ grrd's Puzzle is free, no ads, no in-app purchases.
 * Licensed under the MPL License
 
 Click here to play: <https://grrd01.github.io/Puzzle/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+[![Featured on VibeGameBox](https://vibegamebox.com/badges/featured.svg)](https://vibegamebox.com/games/puzzle/)
